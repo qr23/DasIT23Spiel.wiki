@@ -1,2 +1,2 @@
 # Klassen
-* [Dialog][io.Dialog]
+* [Dialog](io.Dialog)
